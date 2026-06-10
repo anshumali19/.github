@@ -4,10 +4,10 @@
 
 ## Ecosystem
 
-*   🔒 **[glowlang-core](https://github.com/anshumali19/glowlang-core)**: The private core engine (VM, Compiler, JIT, GC).
-*   📖 **[glowlang-docs](https://github.com/anshumali19/glowlang-docs)**: The official documentation, tutorials, and language reference.
-*   📦 **[glow-packages](https://github.com/anshumali19/glow-packages)**: The public package registry for the GlowLang ecosystem.
-*   💡 **[glowlang-examples](https://github.com/anshumali19/glowlang-examples)**: Example packages and applications.
+*   🔒 **[GlowLang-core](https://github.com/anshumali19/GlowLang-core)**: The private core engine (VM, Compiler, JIT, GC).
+*   📖 **[GlowLang-docs](https://github.com/anshumali19/GlowLang-docs)**: The official documentation, tutorials, and language reference.
+*   📦 **[GlowLang-packages](https://github.com/anshumali19/GlowLang-packages)**: The public package registry for the GlowLang ecosystem.
+*   💡 **[GlowLang-examples](https://github.com/anshumali19/GlowLang-examples)**: Example packages and applications.
 
 ## Quick Start
 
