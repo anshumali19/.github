@@ -1,14 +1,20 @@
 # GlowLang
 
-**A production-grade programming language with natural-language syntax, SIMD tensors, built-in HTTP, SQLite ORM, JIT compilation, and a complete developer ecosystem.**
+A programming language that reads close to English, with a bytecode VM, JIT compilers for x86-64
+and ARM64, and HTTP, SQLite, PostgreSQL, WebSockets, JSON and tensors built in.
 
-## Ecosystem
+```glow
+let langs = ["Glow", "C"]
+for each lang in langs:
+    when lang.starts_with("G"):
+        show "I know " + lang
+    end
+end
+```
 
-*   🔒 **[GlowLang-core](https://github.com/anshumali19/GlowLang-core)**: The private core engine (VM, Compiler, JIT, GC).
-*   📖 **[GlowLang-docs](https://github.com/anshumali19/GlowLang-docs)**: The official documentation, tutorials, and language reference.
-*   📦 **[GlowLang-packages](https://github.com/anshumali19/GlowLang-packages)**: The public package registry for the GlowLang ecosystem.
-*   💡 **[GlowLang-examples](https://github.com/anshumali19/GlowLang-examples)**: Example packages and applications.
+- **[GlowLang-core](https://github.com/anshumali19/GlowLang-core)**: the language, its standard library and tools
+- **[GlowLang-docs](https://github.com/anshumali19/GlowLang-docs)**: installing it, syntax, FAQ and roadmap
+- **[GlowLang-packages](https://github.com/anshumali19/GlowLang-packages)**: the package registry and the downloads
+- **[GlowLang-examples](https://github.com/anshumali19/GlowLang-examples)**: example programs
 
-## Quick Start
-
-Read our [documentation](https://github.com/anshumali19/glowlang-docs) to get started!
+Start with [GlowLang in 10 minutes](https://github.com/anshumali19/GlowLang-core/blob/main/docs/glowlang_in_10_minutes.md).
